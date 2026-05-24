@@ -1,0 +1,14 @@
+node_modules/
+.env
+logs/
+*.log
+dist/
+coverage/
+.DS_Store
+*.swp
+*.swo
+*~
+data/uploads/
+*.csv
+!data/user_transactions.csv
+!data/exchange_transactions.csv
