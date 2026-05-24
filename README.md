@@ -1,4 +1,4 @@
-# KoinX Transaction Reconciliation Engine
+# Crypto (KoinX) Transaction Reconciliation Engine
 
 A production-grade crypto transaction reconciliation engine built with Node.js, MongoDB, Redis, and BullMQ that matches user-reported transactions with exchange-provided transaction data and generates structured reconciliation reports.
 
